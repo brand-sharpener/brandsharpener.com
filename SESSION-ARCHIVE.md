@@ -8,8 +8,8 @@ to the bottom as they happen.
 
 | Date | Presenter | Topic |
 |---|---|---|
-| 2024 | Brett Harris | Midjourney for storyboarding |
-| 2024 | Yogesh Chavda | How he built a churn prediction model for a client in the hearing aid industry |
+| Nov 2024 | Brett Harris | Midjourney for storyboarding |
+| Nov 2024 | Yogesh Chavda | How he built a churn prediction model for a client in the hearing aid industry |
 
 ## 2024–2025 Season
 
@@ -44,6 +44,7 @@ to the bottom as they happen.
 | Aug 21, 2026 | Curt Meinhold | Private AI on Your Desktop: Getting Started with Small Language Models |
 | Sept 18, 2026 | Christina Boris | A Practical GenAI Use Case for Presentations — demoed Napkin AI, a text-to-visual tool |
 | Oct 16, 2026 | Tahnee Perry | The Buyer Journey for the AI-Native Era — drawing on two decades in go-to-market strategy and AI, Tahnee explored how the buyer journey is being reshaped in the AI-native era and what that means for how marketers build trust and drive growth. A polished, engaging session from a seasoned keynote speaker and AI educator. |
+| Nov 20, 2026 | Matthew Woods (Checkmark Automations) | Turning Scattered Marketing Data into Clear Insight with AI — how AI can connect scattered marketing data sources, flag what's working and replace hours of manual reporting, plus a simple framework to apply right away. |
 
 ## Notes
 
